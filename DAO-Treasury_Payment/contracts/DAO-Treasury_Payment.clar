@@ -62,7 +62,6 @@
     (ok true)
   )
 )
-
 ;; Deposit funds to treasury
 (define-public (deposit-to-treasury (amount uint))
   (begin
