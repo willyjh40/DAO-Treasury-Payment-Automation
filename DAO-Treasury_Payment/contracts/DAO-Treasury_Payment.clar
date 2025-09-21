@@ -281,7 +281,6 @@
   ;; For now, returns the next payment ID to check
   (var-get next-payment-id)
 )
-
 ;; Contract initialization
 (begin
   (map-set dao-members CONTRACT_OWNER true)
