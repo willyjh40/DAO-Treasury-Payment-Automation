@@ -206,7 +206,6 @@
     )
   )
 )
-
 ;; Batch execute multiple payments
 (define-public (batch-execute-payments (payment-ids (list 10 uint)))
   (begin
