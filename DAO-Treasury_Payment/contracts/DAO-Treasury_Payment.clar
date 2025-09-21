@@ -275,7 +275,6 @@
     error false
   )
 )
-
 ;; Get payments due for execution
 (define-read-only (get-due-payments (current-timestamp uint))
   ;; This would need to be implemented with a list iteration
