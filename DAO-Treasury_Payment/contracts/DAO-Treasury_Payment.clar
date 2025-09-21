@@ -224,7 +224,6 @@
     (ok true)
   )
 )
-
 ;; Update voting threshold
 (define-public (update-voting-threshold (new-threshold uint))
   (begin
