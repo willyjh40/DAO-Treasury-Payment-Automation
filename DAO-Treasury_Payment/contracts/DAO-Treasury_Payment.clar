@@ -71,7 +71,6 @@
     (ok true)
   )
 )
-
 ;; Propose a new payment
 (define-public (propose-payment 
   (recipient principal) 
