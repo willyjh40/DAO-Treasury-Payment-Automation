@@ -119,7 +119,6 @@
     )
   )
 )
-
 ;; Vote on a payment proposal
 (define-public (vote-on-payment (payment-id uint) (approve bool))
   (let
