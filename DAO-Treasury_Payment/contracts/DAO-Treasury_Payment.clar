@@ -152,7 +152,6 @@
     )
   )
 )
-
 ;; Execute approved payment
 (define-public (execute-payment (payment-id uint))
   (let
